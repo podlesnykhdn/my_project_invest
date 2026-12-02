@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-02",
-    "time": "15:26",
+    "time": "15:38",
     "month": 12,
     "weekday": 2,
     "is_friday": false
@@ -14,14 +14,14 @@
     "usd_change": 0.0
   },
   "oil": {
-    "price": 93.48,
+    "price": 93.24,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 273500.0,
+    "total_value": 273381.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -47,10 +47,10 @@
         "ticker": "LENT",
         "name": "МКПАО «Лента»",
         "qty": 10,
-        "price": 1861.5,
+        "price": 1856.5,
         "change": 0,
         "pct": 0,
-        "value": 18615.0,
+        "value": 18565.0,
         "day_rub": 0,
         "pe": 6.4,
         "eps_ttm": 290.0,
@@ -58,17 +58,17 @@
         "pe_vs_sector": "на уровне среднего",
         "ath": 2300,
         "prev_price": null,
-        "pct_from_ath": -19.1,
+        "pct_from_ath": -19.3,
         "near_ath": false
       },
       {
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 292,
-        "price": 285.44,
+        "price": 285.08,
         "change": 0,
         "pct": 0,
-        "value": 83348.0,
+        "value": 83243.0,
         "day_rub": 0,
         "pe": 3.6,
         "eps_ttm": 78.4,
@@ -83,10 +83,10 @@
         "ticker": "TGLD",
         "name": "БПИФ «Тинькофф Золото»",
         "qty": 3676,
-        "price": 11.84,
+        "price": 11.85,
         "change": 0,
         "pct": 0,
-        "value": 43524.0,
+        "value": 43561.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -133,7 +133,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 93.48,
+      "price": 93.24,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -191,9 +191,9 @@
     "prev_date": "2026-11-16",
     "curr_date": "2026-12-02",
     "prev_value": 317879.0,
-    "curr_value": 273500.0,
-    "diff_rub": -44379.0,
-    "diff_pct": -13.96,
+    "curr_value": 273381.0,
+    "diff_rub": -44498.0,
+    "diff_pct": -14.0,
     "positions": [
       {
         "ticker": "X5",
@@ -205,38 +205,38 @@
       {
         "ticker": "LENT",
         "prev_price": 1910.5,
-        "curr_price": 1861.5,
-        "diff": -49.0,
-        "pct": -2.56
+        "curr_price": 1856.5,
+        "diff": -54.0,
+        "pct": -2.83
       },
       {
         "ticker": "SBER",
         "prev_price": 299.26,
-        "curr_price": 285.44,
-        "diff": -13.82,
-        "pct": -4.62
+        "curr_price": 285.08,
+        "diff": -14.18,
+        "pct": -4.74
       },
       {
         "ticker": "TGLD",
         "prev_price": 12.59,
-        "curr_price": 11.84,
-        "diff": -0.75,
-        "pct": -5.96
+        "curr_price": 11.85,
+        "diff": -0.74,
+        "pct": -5.88
       }
     ],
     "best": {
-      "ticker": "LENT",
-      "prev_price": 1910.5,
-      "curr_price": 1861.5,
-      "diff": -49.0,
-      "pct": -2.56
+      "ticker": "X5",
+      "prev_price": 2394,
+      "curr_price": 2327.5,
+      "diff": -66.5,
+      "pct": -2.78
     },
     "worst": {
       "ticker": "TGLD",
       "prev_price": 12.59,
-      "curr_price": 11.84,
-      "diff": -0.75,
-      "pct": -5.96
+      "curr_price": 11.85,
+      "diff": -0.74,
+      "pct": -5.88
     }
   },
   "inefficiencies": {
@@ -13419,11 +13419,11 @@
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
     "total_invested": 301447.08,
-    "total_current": 273573.26,
-    "total_pnl": -27873.82,
-    "total_pnl_pct": -9.25,
-    "total_shares": 229975.98,
-    "total_etf": 43523.84,
+    "total_current": 273454.9,
+    "total_pnl": -27992.18,
+    "total_pnl_pct": -9.29,
+    "total_shares": 229820.86,
+    "total_etf": 43560.6,
     "total_bonds": 0.0,
     "positions": [
       {
@@ -13444,11 +13444,11 @@
         "itype": "share",
         "qty": 10.0,
         "avg_price": 1742.1,
-        "curr_price": 1861.5,
+        "curr_price": 1856.5,
         "invested": 17421.0,
-        "current_val": 18615.0,
-        "pnl": -2209.5,
-        "pnl_pct": -12.68
+        "current_val": 18565.0,
+        "pnl": -2259.5,
+        "pnl_pct": -12.97
       },
       {
         "figi": "TCS80A101X50",
@@ -13456,11 +13456,11 @@
         "itype": "etf",
         "qty": 3676.0,
         "avg_price": 13.27,
-        "curr_price": 11.84,
+        "curr_price": 11.85,
         "invested": 48780.52,
-        "current_val": 43523.84,
-        "pnl": -7993.02,
-        "pnl_pct": -16.39
+        "current_val": 43560.6,
+        "pnl": -7956.26,
+        "pnl_pct": -16.31
       },
       {
         "figi": "BBG004730N88",
@@ -13468,11 +13468,11 @@
         "itype": "share",
         "qty": 292.0,
         "avg_price": 276.43,
-        "curr_price": 285.44,
+        "curr_price": 285.08,
         "invested": 80717.56,
-        "current_val": 83348.48,
-        "pnl": 2939.87,
-        "pnl_pct": 3.64
+        "current_val": 83243.36,
+        "pnl": 2834.75,
+        "pnl_pct": 3.51
       }
     ],
     "as_of": "2026-12-02"
@@ -13523,8 +13523,8 @@
     "net_invested": 334343.01,
     "deposit_value": 371888.96,
     "deposit_income": 37545.95,
-    "stocks_current": 273573.26,
-    "diff": -98315.7,
+    "stocks_current": 273454.9,
+    "diff": -98434.06,
     "sber_rate_today": 6.5
   }
 }
