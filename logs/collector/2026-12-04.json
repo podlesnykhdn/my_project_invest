@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-04",
-    "time": "10:15",
+    "time": "10:27",
     "month": 12,
     "weekday": 4,
     "is_friday": true
@@ -14,14 +14,14 @@
     "usd_change": 0.0
   },
   "oil": {
-    "price": 91.05,
+    "price": 90.9,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 271093.0,
+    "total_value": 270552.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,10 +29,10 @@
         "ticker": "X5",
         "name": "ПАО «Корпоративный центр ИКС 5»",
         "qty": 55,
-        "price": 2289.5,
+        "price": 2282.0,
         "change": 0,
         "pct": 0,
-        "value": 125922.0,
+        "value": 125510.0,
         "day_rub": 0,
         "pe": 7.5,
         "eps_ttm": 306.0,
@@ -40,7 +40,7 @@
         "pe_vs_sector": "выше среднего",
         "ath": 3764,
         "prev_price": null,
-        "pct_from_ath": -39.2,
+        "pct_from_ath": -39.4,
         "near_ath": false
       },
       {
@@ -65,10 +65,10 @@
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 292,
-        "price": 283.58,
+        "price": 283.14,
         "change": 0,
         "pct": 0,
-        "value": 82805.0,
+        "value": 82677.0,
         "day_rub": 0,
         "pe": 3.6,
         "eps_ttm": 78.4,
@@ -76,7 +76,7 @@
         "pe_vs_sector": "ниже среднего",
         "ath": 388.11,
         "prev_price": null,
-        "pct_from_ath": -26.9,
+        "pct_from_ath": -27.0,
         "near_ath": false
       },
       {
@@ -133,7 +133,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 91.05,
+      "price": 90.9,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -191,16 +191,16 @@
     "prev_date": "2026-11-16",
     "curr_date": "2026-12-04",
     "prev_value": 317879.0,
-    "curr_value": 271093.0,
-    "diff_rub": -46786.0,
-    "diff_pct": -14.72,
+    "curr_value": 270552.0,
+    "diff_rub": -47327.0,
+    "diff_pct": -14.89,
     "positions": [
       {
         "ticker": "X5",
         "prev_price": 2394,
-        "curr_price": 2289.5,
-        "diff": -104.5,
-        "pct": -4.37
+        "curr_price": 2282.0,
+        "diff": -112.0,
+        "pct": -4.68
       },
       {
         "ticker": "LENT",
@@ -212,9 +212,9 @@
       {
         "ticker": "SBER",
         "prev_price": 299.26,
-        "curr_price": 283.58,
-        "diff": -15.68,
-        "pct": -5.24
+        "curr_price": 283.14,
+        "diff": -16.12,
+        "pct": -5.39
       },
       {
         "ticker": "TGLD",
@@ -234,9 +234,9 @@
     "worst": {
       "ticker": "SBER",
       "prev_price": 299.26,
-      "curr_price": 283.58,
-      "diff": -15.68,
-      "pct": -5.24
+      "curr_price": 283.14,
+      "diff": -16.12,
+      "pct": -5.39
     }
   },
   "inefficiencies": {
@@ -13419,10 +13419,10 @@
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
     "total_invested": 301447.08,
-    "total_current": 273594.54,
-    "total_pnl": -27852.54,
-    "total_pnl_pct": -9.24,
-    "total_shares": 227127.86,
+    "total_current": 273053.56,
+    "total_pnl": -28393.52,
+    "total_pnl_pct": -9.42,
+    "total_shares": 226586.88,
     "total_etf": 43964.96,
     "total_bonds": 0.0,
     "positions": [
@@ -13432,11 +13432,11 @@
         "itype": "share",
         "qty": 55.0,
         "avg_price": 2809.6,
-        "curr_price": 2289.5,
+        "curr_price": 2282.0,
         "invested": 154528.0,
-        "current_val": 125922.5,
-        "pnl": -28742.5,
-        "pnl_pct": -18.6
+        "current_val": 125510.0,
+        "pnl": -29155.0,
+        "pnl_pct": -18.87
       },
       {
         "figi": "FUTCNY122600",
@@ -13444,11 +13444,11 @@
         "itype": "futures",
         "qty": -25.0,
         "avg_price": 12.48,
-        "curr_price": 12.497,
+        "curr_price": 12.485,
         "invested": -312.0,
-        "current_val": -312.43,
-        "pnl": -350.0,
-        "pnl_pct": 112.18
+        "current_val": -312.12,
+        "pnl": 25.0,
+        "pnl_pct": -8.01
       },
       {
         "figi": "BBG0063FKTD9",
@@ -13468,11 +13468,11 @@
         "itype": "futures",
         "qty": -8.0,
         "avg_price": 3.674,
-        "curr_price": 3.669,
+        "curr_price": 3.667,
         "invested": -29.39,
-        "current_val": -29.35,
-        "pnl": 331.35,
-        "pnl_pct": -1127.35
+        "current_val": -29.34,
+        "pnl": 463.89,
+        "pnl_pct": -1578.29
       },
       {
         "figi": "TCS80A101X50",
@@ -13492,11 +13492,11 @@
         "itype": "share",
         "qty": 292.0,
         "avg_price": 276.43,
-        "curr_price": 283.58,
+        "curr_price": 283.14,
         "invested": 80717.56,
-        "current_val": 82805.36,
-        "pnl": 2396.75,
-        "pnl_pct": 2.97
+        "current_val": 82676.88,
+        "pnl": 2268.27,
+        "pnl_pct": 2.81
       }
     ],
     "as_of": "2026-12-04"
@@ -13509,38 +13509,8 @@
       "BELU": [],
       "TGLD": []
     },
-    "global_alerts": [
-      {
-        "id": "SANCTIONS_NEW",
-        "signal": "danger",
-        "message": "Новые санкционные риски — общий негатив для российского рынка",
-        "news_title": "ЕС запланировал санкции на поставки бензина и дизеля в Россию",
-        "source": "РБК",
-        "portfolio_impact": {
-          "SBER": {
-            "signal": "high_risk",
-            "reason": "Банковский сектор наиболее уязвим к санкциям"
-          },
-          "X5": {
-            "signal": "low_risk",
-            "reason": "Ритейл менее уязвим — внутренний рынок"
-          },
-          "LENT": {
-            "signal": "low_risk",
-            "reason": "Аналогично X5"
-          },
-          "BELU": {
-            "signal": "low_risk",
-            "reason": "Внутренний рынок, но импортный алкоголь под риском"
-          },
-          "TGLD": {
-            "signal": "positive",
-            "reason": "Золото — защитный актив в условиях санкций"
-          }
-        }
-      }
-    ],
-    "total_collected": 115
+    "global_alerts": [],
+    "total_collected": 85
   },
   "rules_fired": [
     {
@@ -13567,67 +13537,9 @@
           "reason": "Новогодний рост выручки"
         }
       }
-    },
-    {
-      "rule_id": "SANCTIONS_NEW",
-      "signal": "danger",
-      "message": "Новые санкционные риски — общий негатив для российского рынка (РБК): ЕС запланировал санкции на поставки бензина и дизеля в Россию",
-      "portfolio_impact": {
-        "SBER": {
-          "signal": "high_risk",
-          "reason": "Банковский сектор наиболее уязвим к санкциям"
-        },
-        "X5": {
-          "signal": "low_risk",
-          "reason": "Ритейл менее уязвим — внутренний рынок"
-        },
-        "LENT": {
-          "signal": "low_risk",
-          "reason": "Аналогично X5"
-        },
-        "BELU": {
-          "signal": "low_risk",
-          "reason": "Внутренний рынок, но импортный алкоголь под риском"
-        },
-        "TGLD": {
-          "signal": "positive",
-          "reason": "Золото — защитный актив в условиях санкций"
-        }
-      }
     }
   ],
-  "portfolio_signals": {
-    "SBER": [
-      {
-        "signal": "high_risk",
-        "reason": "Банковский сектор наиболее уязвим к санкциям"
-      }
-    ],
-    "X5": [
-      {
-        "signal": "low_risk",
-        "reason": "Ритейл менее уязвим — внутренний рынок"
-      }
-    ],
-    "LENT": [
-      {
-        "signal": "low_risk",
-        "reason": "Аналогично X5"
-      }
-    ],
-    "BELU": [
-      {
-        "signal": "low_risk",
-        "reason": "Внутренний рынок, но импортный алкоголь под риском"
-      }
-    ],
-    "TGLD": [
-      {
-        "signal": "positive",
-        "reason": "Золото — защитный актив в условиях санкций"
-      }
-    ]
-  },
+  "portfolio_signals": {},
   "deposit_comparison": {
     "date": "2026-12-04",
     "total_spent": 434884.61,
@@ -13635,8 +13547,8 @@
     "net_invested": 334343.01,
     "deposit_value": 372060.51,
     "deposit_income": 37717.5,
-    "stocks_current": 273594.54,
-    "diff": -98465.97,
+    "stocks_current": 273053.56,
+    "diff": -99006.95,
     "sber_rate_today": 6.5
   }
 }
