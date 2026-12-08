@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-08",
-    "time": "15:59",
+    "time": "18:03",
     "month": 12,
     "weekday": 1,
     "is_friday": false
@@ -14,14 +14,14 @@
     "usd_change": 0.66
   },
   "oil": {
-    "price": 89.86,
+    "price": 90.04,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 262685.0,
+    "total_value": 259318.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,10 +29,10 @@
         "ticker": "X5",
         "name": "ПАО «Корпоративный центр ИКС 5»",
         "qty": 55,
-        "price": 2215.0,
+        "price": 2217.5,
         "change": 0,
         "pct": 0,
-        "value": 121825.0,
+        "value": 121962.0,
         "day_rub": 0,
         "pe": 7.2,
         "eps_ttm": 306.0,
@@ -40,17 +40,17 @@
         "pe_vs_sector": "выше среднего",
         "ath": 3764,
         "prev_price": null,
-        "pct_from_ath": -41.2,
+        "pct_from_ath": -41.1,
         "near_ath": false
       },
       {
         "ticker": "LENT",
         "name": "МКПАО «Лента»",
-        "qty": 8,
-        "price": 1794.0,
+        "qty": 6,
+        "price": 1800.5,
         "change": 0,
         "pct": 0,
-        "value": 14352.0,
+        "value": 10803.0,
         "day_rub": 0,
         "pe": 6.2,
         "eps_ttm": 290.0,
@@ -58,17 +58,17 @@
         "pe_vs_sector": "на уровне среднего",
         "ath": 2300,
         "prev_price": null,
-        "pct_from_ath": -22.0,
+        "pct_from_ath": -21.7,
         "near_ath": false
       },
       {
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 292,
-        "price": 278.41,
+        "price": 278.81,
         "change": 0,
         "pct": 0,
-        "value": 81296.0,
+        "value": 81413.0,
         "day_rub": 0,
         "pe": 3.6,
         "eps_ttm": 78.4,
@@ -76,7 +76,7 @@
         "pe_vs_sector": "ниже среднего",
         "ath": 388.11,
         "prev_price": null,
-        "pct_from_ath": -28.3,
+        "pct_from_ath": -28.2,
         "near_ath": false
       },
       {
@@ -100,11 +100,11 @@
       {
         "ticker": "futures",
         "name": "futures",
-        "qty": 40,
-        "price": 3.614,
+        "qty": 20,
+        "price": 3.626,
         "change": 0,
         "pct": 0,
-        "value": 145.0,
+        "value": 73.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -151,7 +151,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 89.86,
+      "price": 90.04,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -214,30 +214,30 @@
     "prev_date": "2026-11-16",
     "curr_date": "2026-12-08",
     "prev_value": 317879.0,
-    "curr_value": 262685.0,
-    "diff_rub": -55194.0,
-    "diff_pct": -17.36,
+    "curr_value": 259318.0,
+    "diff_rub": -58561.0,
+    "diff_pct": -18.42,
     "positions": [
       {
         "ticker": "X5",
         "prev_price": 2394,
-        "curr_price": 2215.0,
-        "diff": -179.0,
-        "pct": -7.48
+        "curr_price": 2217.5,
+        "diff": -176.5,
+        "pct": -7.37
       },
       {
         "ticker": "LENT",
         "prev_price": 1910.5,
-        "curr_price": 1794.0,
-        "diff": -116.5,
-        "pct": -6.1
+        "curr_price": 1800.5,
+        "diff": -110.0,
+        "pct": -5.76
       },
       {
         "ticker": "SBER",
         "prev_price": 299.26,
-        "curr_price": 278.41,
-        "diff": -20.85,
-        "pct": -6.97
+        "curr_price": 278.81,
+        "diff": -20.45,
+        "pct": -6.83
       },
       {
         "ticker": "TGLD",
@@ -249,24 +249,24 @@
       {
         "ticker": "futures",
         "prev_price": 3.23,
-        "curr_price": 3.614,
-        "diff": 0.38,
-        "pct": 11.89
+        "curr_price": 3.626,
+        "diff": 0.4,
+        "pct": 12.26
       }
     ],
     "best": {
       "ticker": "futures",
       "prev_price": 3.23,
-      "curr_price": 3.614,
-      "diff": 0.38,
-      "pct": 11.89
+      "curr_price": 3.626,
+      "diff": 0.4,
+      "pct": 12.26
     },
     "worst": {
       "ticker": "X5",
       "prev_price": 2394,
-      "curr_price": 2215.0,
-      "diff": -179.0,
-      "pct": -7.48
+      "curr_price": 2217.5,
+      "diff": -176.5,
+      "pct": -7.37
     }
   },
   "inefficiencies": {
@@ -13454,11 +13454,11 @@
   "tinkoff_portfolio": {
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
-    "total_invested": 298459.52,
-    "total_current": 269006.02,
-    "total_pnl": -29453.5,
-    "total_pnl_pct": -9.87,
-    "total_shares": 217472.72,
+    "total_invested": 295047.98,
+    "total_current": 268436.05,
+    "total_pnl": -26611.93,
+    "total_pnl_pct": -9.02,
+    "total_shares": 214178.02,
     "total_etf": 45067.76,
     "total_bonds": 0.0,
     "positions": [
@@ -13468,11 +13468,11 @@
         "itype": "share",
         "qty": 55.0,
         "avg_price": 2809.6,
-        "curr_price": 2215.0,
+        "curr_price": 2217.5,
         "invested": 154528.0,
-        "current_val": 121825.0,
-        "pnl": -32840.0,
-        "pnl_pct": -21.25
+        "current_val": 121962.5,
+        "pnl": -32702.5,
+        "pnl_pct": -21.16
       },
       {
         "figi": "FUTCNY122600",
@@ -13480,35 +13480,35 @@
         "itype": "futures",
         "qty": 40.0,
         "avg_price": 12.416,
-        "curr_price": 12.408,
+        "curr_price": 12.41,
         "invested": 496.64,
-        "current_val": 496.32,
-        "pnl": -360.0,
-        "pnl_pct": -72.49
+        "current_val": 496.4,
+        "pnl": -240.0,
+        "pnl_pct": -48.32
       },
       {
         "figi": "BBG0063FKTD9",
         "ticker": "LENT",
         "itype": "share",
-        "qty": 8.0,
+        "qty": 6.0,
         "avg_price": 1742.1,
-        "curr_price": 1794.0,
-        "invested": 13936.8,
-        "current_val": 14352.0,
-        "pnl": -2214.5,
-        "pnl_pct": -15.89
+        "curr_price": 1800.5,
+        "invested": 10452.6,
+        "current_val": 10803.0,
+        "pnl": -1587.5,
+        "pnl_pct": -15.19
       },
       {
         "figi": "FNG122600000",
         "ticker": "futures",
         "itype": "futures",
-        "qty": -8.0,
-        "avg_price": 3.608,
-        "curr_price": 3.614,
-        "invested": -28.86,
-        "current_val": -28.91,
-        "pnl": -4156.46,
-        "pnl_pct": 14400.15
+        "qty": 20.0,
+        "avg_price": 3.633,
+        "curr_price": 3.626,
+        "invested": 72.66,
+        "current_val": 72.52,
+        "pnl": -6703.96,
+        "pnl_pct": -9226.48
       },
       {
         "figi": "TCS80A101X50",
@@ -13528,11 +13528,11 @@
         "itype": "share",
         "qty": 292.0,
         "avg_price": 276.43,
-        "curr_price": 278.41,
+        "curr_price": 278.81,
         "invested": 80717.56,
-        "current_val": 81295.72,
-        "pnl": 887.11,
-        "pnl_pct": 1.1
+        "current_val": 81412.52,
+        "pnl": 1003.91,
+        "pnl_pct": 1.24
       }
     ],
     "as_of": "2026-12-08"
@@ -13550,8 +13550,8 @@
         "id": "SANCTIONS_NEW",
         "signal": "danger",
         "message": "Новые санкционные риски — общий негатив для российского рынка",
-        "news_title": "США ввели очередные санкции против иранского нефтяного сектора",
-        "source": "Интерфакс",
+        "news_title": "Под санкции США попали двое лиц с гражданством РФ и компания из Рязани",
+        "source": "Ведомости",
         "portfolio_impact": {
           "SBER": {
             "signal": "high_risk",
@@ -13576,7 +13576,7 @@
         }
       }
     ],
-    "total_collected": 115
+    "total_collected": 85
   },
   "rules_fired": [
     {
@@ -13607,7 +13607,7 @@
     {
       "rule_id": "SANCTIONS_NEW",
       "signal": "danger",
-      "message": "Новые санкционные риски — общий негатив для российского рынка (Интерфакс): США ввели очередные санкции против иранского нефтяного сектора",
+      "message": "Новые санкционные риски — общий негатив для российского рынка (Ведомости): Под санкции США попали двое лиц с гражданством РФ и компания из Рязани",
       "portfolio_impact": {
         "SBER": {
           "signal": "high_risk",
@@ -13671,8 +13671,8 @@
     "net_invested": 334343.01,
     "deposit_value": 372403.62,
     "deposit_income": 38060.61,
-    "stocks_current": 269006.02,
-    "diff": -103397.6,
+    "stocks_current": 268436.05,
+    "diff": -103967.57,
     "sber_rate_today": 6.5
   }
 }
