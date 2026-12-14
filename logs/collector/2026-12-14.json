@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-14",
-    "time": "08:36",
+    "time": "08:49",
     "month": 12,
     "weekday": 0,
     "is_friday": false
@@ -14,14 +14,14 @@
     "usd_change": 0.0
   },
   "oil": {
-    "price": 83.59,
+    "price": 83.77,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 241036.0,
+    "total_value": 240576.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,28 +29,28 @@
         "ticker": "X5",
         "name": "ПАО «Корпоративный центр ИКС 5»",
         "qty": 55,
-        "price": 2005.5,
+        "price": 2004.0,
         "change": 0,
         "pct": 0,
-        "value": 110302.0,
+        "value": 110220.0,
         "day_rub": 0,
-        "pe": 6.6,
+        "pe": 6.5,
         "eps_ttm": 306.0,
         "pe_sector_avg": 6.5,
         "pe_vs_sector": "на уровне среднего",
         "ath": 3764,
         "prev_price": null,
-        "pct_from_ath": -46.7,
+        "pct_from_ath": -46.8,
         "near_ath": false
       },
       {
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 310,
-        "price": 277.35,
+        "price": 277.63,
         "change": 0,
         "pct": 0,
-        "value": 85978.0,
+        "value": 86065.0,
         "day_rub": 0,
         "pe": 3.5,
         "eps_ttm": 78.4,
@@ -82,11 +82,11 @@
       {
         "ticker": "futures",
         "name": "futures",
-        "qty": 40,
-        "price": 12.403,
+        "qty": 8,
+        "price": 3.919,
         "change": 0,
         "pct": 0,
-        "value": 496.0,
+        "value": 31.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -133,7 +133,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 83.59,
+      "price": 83.77,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -191,23 +191,23 @@
     "prev_date": "2026-11-30",
     "curr_date": "2026-12-14",
     "prev_value": 277133.0,
-    "curr_value": 241036.0,
-    "diff_rub": -36097.0,
-    "diff_pct": -13.03,
+    "curr_value": 240576.0,
+    "diff_rub": -36557.0,
+    "diff_pct": -13.19,
     "positions": [
       {
         "ticker": "X5",
         "prev_price": 2377.0,
-        "curr_price": 2005.5,
-        "diff": -371.5,
-        "pct": -15.63
+        "curr_price": 2004.0,
+        "diff": -373.0,
+        "pct": -15.69
       },
       {
         "ticker": "SBER",
         "prev_price": 288.73,
-        "curr_price": 277.35,
-        "diff": -11.38,
-        "pct": -3.94
+        "curr_price": 277.63,
+        "diff": -11.1,
+        "pct": -3.84
       },
       {
         "ticker": "TGLD",
@@ -227,9 +227,9 @@
     "worst": {
       "ticker": "X5",
       "prev_price": 2377.0,
-      "curr_price": 2005.5,
-      "diff": -371.5,
-      "pct": -15.63
+      "curr_price": 2004.0,
+      "diff": -373.0,
+      "pct": -15.69
     }
   },
   "inefficiencies": {
@@ -10125,11 +10125,11 @@
   "tinkoff_portfolio": {
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
-    "total_invested": 289526.36,
-    "total_current": 249370.74,
-    "total_pnl": -40155.62,
-    "total_pnl_pct": -13.87,
-    "total_shares": 196281.0,
+    "total_invested": 289557.7,
+    "total_current": 249115.6,
+    "total_pnl": -40442.1,
+    "total_pnl_pct": -13.97,
+    "total_shares": 196285.3,
     "total_etf": 44259.04,
     "total_bonds": 0.0,
     "positions": [
@@ -10139,11 +10139,11 @@
         "itype": "share",
         "qty": 55.0,
         "avg_price": 2809.6,
-        "curr_price": 2005.5,
+        "curr_price": 2004.0,
         "invested": 154528.0,
-        "current_val": 110302.5,
-        "pnl": -44362.5,
-        "pnl_pct": -28.71
+        "current_val": 110220.0,
+        "pnl": -44445.0,
+        "pnl_pct": -28.76
       },
       {
         "figi": "FUTCNY122600",
@@ -10151,11 +10151,23 @@
         "itype": "futures",
         "qty": 40.0,
         "avg_price": 12.416,
-        "curr_price": 12.403,
+        "curr_price": 12.401,
         "invested": 496.64,
-        "current_val": 496.12,
-        "pnl": -480.0,
-        "pnl_pct": -96.65
+        "current_val": 496.04,
+        "pnl": -640.0,
+        "pnl_pct": -128.87
+      },
+      {
+        "figi": "FNG122600000",
+        "ticker": "futures",
+        "itype": "futures",
+        "qty": 8.0,
+        "avg_price": 3.917,
+        "curr_price": 3.919,
+        "invested": 31.34,
+        "current_val": 31.35,
+        "pnl": -132.47,
+        "pnl_pct": -422.74
       },
       {
         "figi": "TCS80A101X50",
@@ -10175,11 +10187,11 @@
         "itype": "share",
         "qty": 310.0,
         "avg_price": 276.52,
-        "curr_price": 277.35,
+        "curr_price": 277.63,
         "invested": 85721.2,
-        "current_val": 85978.5,
-        "pnl": 566.07,
-        "pnl_pct": 0.66
+        "current_val": 86065.3,
+        "pnl": 652.87,
+        "pnl_pct": 0.76
       }
     ],
     "as_of": "2026-12-14"
@@ -10318,8 +10330,8 @@
     "net_invested": 334343.01,
     "deposit_value": 372918.28,
     "deposit_income": 38575.27,
-    "stocks_current": 249370.74,
-    "diff": -123547.54,
+    "stocks_current": 249115.6,
+    "diff": -123802.68,
     "sber_rate_today": 6.5
   }
 }
