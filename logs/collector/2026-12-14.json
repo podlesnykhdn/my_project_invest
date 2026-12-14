@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-14",
-    "time": "15:28",
+    "time": "15:40",
     "month": 12,
     "weekday": 0,
     "is_friday": false
@@ -14,14 +14,14 @@
     "usd_change": 0.83
   },
   "oil": {
-    "price": 85.36,
+    "price": 85.38,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 240925.0,
+    "total_value": 241021.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -47,10 +47,10 @@
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 310,
-        "price": 277.08,
+        "price": 277.39,
         "change": 0,
         "pct": 0,
-        "value": 85895.0,
+        "value": 85991.0,
         "day_rub": 0,
         "pe": 3.5,
         "eps_ttm": 78.4,
@@ -58,7 +58,7 @@
         "pe_vs_sector": "ниже среднего",
         "ath": 388.11,
         "prev_price": null,
-        "pct_from_ath": -28.6,
+        "pct_from_ath": -28.5,
         "near_ath": false
       },
       {
@@ -83,10 +83,10 @@
         "ticker": "futures",
         "name": "futures",
         "qty": 40,
-        "price": 12.415,
+        "price": 12.4,
         "change": 0,
         "pct": 0,
-        "value": 497.0,
+        "value": 496.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -133,7 +133,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 85.36,
+      "price": 85.38,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -191,9 +191,9 @@
     "prev_date": "2026-11-30",
     "curr_date": "2026-12-14",
     "prev_value": 277133.0,
-    "curr_value": 240925.0,
-    "diff_rub": -36208.0,
-    "diff_pct": -13.07,
+    "curr_value": 241021.0,
+    "diff_rub": -36112.0,
+    "diff_pct": -13.03,
     "positions": [
       {
         "ticker": "X5",
@@ -205,9 +205,9 @@
       {
         "ticker": "SBER",
         "prev_price": 288.73,
-        "curr_price": 277.08,
-        "diff": -11.65,
-        "pct": -4.03
+        "curr_price": 277.39,
+        "diff": -11.34,
+        "pct": -3.93
       },
       {
         "ticker": "TGLD",
@@ -10126,10 +10126,10 @@
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
     "total_invested": 289526.36,
-    "total_current": 248743.77,
-    "total_pnl": -40782.59,
-    "total_pnl_pct": -14.09,
-    "total_shares": 196169.8,
+    "total_current": 248839.87,
+    "total_pnl": -40686.49,
+    "total_pnl_pct": -14.05,
+    "total_shares": 196265.9,
     "total_etf": 44259.04,
     "total_bonds": 0.0,
     "positions": [
@@ -10151,11 +10151,11 @@
         "itype": "futures",
         "qty": 40.0,
         "avg_price": 12.416,
-        "curr_price": 12.415,
+        "curr_price": 12.4,
         "invested": 496.64,
-        "current_val": 496.6,
-        "pnl": -120.0,
-        "pnl_pct": -24.16
+        "current_val": 496.0,
+        "pnl": -600.0,
+        "pnl_pct": -120.81
       },
       {
         "figi": "TCS80A101X50",
@@ -10175,11 +10175,11 @@
         "itype": "share",
         "qty": 310.0,
         "avg_price": 276.52,
-        "curr_price": 277.08,
+        "curr_price": 277.39,
         "invested": 85721.2,
-        "current_val": 85894.8,
-        "pnl": 482.37,
-        "pnl_pct": 0.56
+        "current_val": 85990.9,
+        "pnl": 578.47,
+        "pnl_pct": 0.67
       }
     ],
     "as_of": "2026-12-14"
@@ -10192,7 +10192,37 @@
       "BELU": [],
       "TGLD": []
     },
-    "global_alerts": [],
+    "global_alerts": [
+      {
+        "id": "SANCTIONS_NEW",
+        "signal": "danger",
+        "message": "Новые санкционные риски — общий негатив для российского рынка",
+        "news_title": "Страны ЕС договорились продлить санкции против России на три года",
+        "source": "Коммерсант",
+        "portfolio_impact": {
+          "SBER": {
+            "signal": "high_risk",
+            "reason": "Банковский сектор наиболее уязвим к санкциям"
+          },
+          "X5": {
+            "signal": "low_risk",
+            "reason": "Ритейл менее уязвим — внутренний рынок"
+          },
+          "LENT": {
+            "signal": "low_risk",
+            "reason": "Аналогично X5"
+          },
+          "BELU": {
+            "signal": "low_risk",
+            "reason": "Внутренний рынок, но импортный алкоголь под риском"
+          },
+          "TGLD": {
+            "signal": "positive",
+            "reason": "Золото — защитный актив в условиях санкций"
+          }
+        }
+      }
+    ],
     "total_collected": 115
   },
   "rules_fired": [
@@ -10220,9 +10250,67 @@
           "reason": "Новогодний рост выручки"
         }
       }
+    },
+    {
+      "rule_id": "SANCTIONS_NEW",
+      "signal": "danger",
+      "message": "Новые санкционные риски — общий негатив для российского рынка (Коммерсант): Страны ЕС договорились продлить санкции против России на три года",
+      "portfolio_impact": {
+        "SBER": {
+          "signal": "high_risk",
+          "reason": "Банковский сектор наиболее уязвим к санкциям"
+        },
+        "X5": {
+          "signal": "low_risk",
+          "reason": "Ритейл менее уязвим — внутренний рынок"
+        },
+        "LENT": {
+          "signal": "low_risk",
+          "reason": "Аналогично X5"
+        },
+        "BELU": {
+          "signal": "low_risk",
+          "reason": "Внутренний рынок, но импортный алкоголь под риском"
+        },
+        "TGLD": {
+          "signal": "positive",
+          "reason": "Золото — защитный актив в условиях санкций"
+        }
+      }
     }
   ],
-  "portfolio_signals": {},
+  "portfolio_signals": {
+    "SBER": [
+      {
+        "signal": "high_risk",
+        "reason": "Банковский сектор наиболее уязвим к санкциям"
+      }
+    ],
+    "X5": [
+      {
+        "signal": "low_risk",
+        "reason": "Ритейл менее уязвим — внутренний рынок"
+      }
+    ],
+    "LENT": [
+      {
+        "signal": "low_risk",
+        "reason": "Аналогично X5"
+      }
+    ],
+    "BELU": [
+      {
+        "signal": "low_risk",
+        "reason": "Внутренний рынок, но импортный алкоголь под риском"
+      }
+    ],
+    "TGLD": [
+      {
+        "signal": "positive",
+        "reason": "Золото — защитный актив в условиях санкций"
+      }
+    ]
+  },
   "deposit_comparison": {
     "date": "2026-12-14",
     "total_spent": 434884.61,
@@ -10230,8 +10318,8 @@
     "net_invested": 334343.01,
     "deposit_value": 372918.28,
     "deposit_income": 38575.27,
-    "stocks_current": 248743.77,
-    "diff": -124174.51,
+    "stocks_current": 248839.87,
+    "diff": -124078.41,
     "sber_rate_today": 6.5
   }
 }
