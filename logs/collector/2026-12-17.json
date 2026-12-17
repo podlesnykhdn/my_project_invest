@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-17",
-    "time": "12:58",
+    "time": "13:10",
     "month": 12,
     "weekday": 3,
     "is_friday": false
@@ -14,14 +14,14 @@
     "usd_change": 0.0
   },
   "oil": {
-    "price": 86.63,
+    "price": 86.87,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 253195.0,
+    "total_value": 253319.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,10 +29,10 @@
         "ticker": "X5",
         "name": "ПАО «Корпоративный центр ИКС 5»",
         "qty": 55,
-        "price": 1987.0,
+        "price": 1988.5,
         "change": 0,
         "pct": 0,
-        "value": 109285.0,
+        "value": 109368.0,
         "day_rub": 0,
         "pe": 6.5,
         "eps_ttm": 306.0,
@@ -65,10 +65,10 @@
         "ticker": "TGLD",
         "name": "БПИФ «Тинькофф Золото»",
         "qty": 4200,
-        "price": 12.08,
+        "price": 12.09,
         "change": 0,
         "pct": 0,
-        "value": 50736.0,
+        "value": 50778.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -115,7 +115,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 86.63,
+      "price": 86.87,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -168,16 +168,16 @@
     "prev_date": "2026-11-30",
     "curr_date": "2026-12-17",
     "prev_value": 277133.0,
-    "curr_value": 253195.0,
-    "diff_rub": -23938.0,
-    "diff_pct": -8.64,
+    "curr_value": 253319.0,
+    "diff_rub": -23814.0,
+    "diff_pct": -8.59,
     "positions": [
       {
         "ticker": "X5",
         "prev_price": 2377.0,
-        "curr_price": 1987.0,
-        "diff": -390.0,
-        "pct": -16.41
+        "curr_price": 1988.5,
+        "diff": -388.5,
+        "pct": -16.34
       },
       {
         "ticker": "SBER",
@@ -189,24 +189,24 @@
       {
         "ticker": "TGLD",
         "prev_price": 11.67,
-        "curr_price": 12.08,
-        "diff": 0.41,
-        "pct": 3.51
+        "curr_price": 12.09,
+        "diff": 0.42,
+        "pct": 3.6
       }
     ],
     "best": {
       "ticker": "TGLD",
       "prev_price": 11.67,
-      "curr_price": 12.08,
-      "diff": 0.41,
-      "pct": 3.51
+      "curr_price": 12.09,
+      "diff": 0.42,
+      "pct": 3.6
     },
     "worst": {
       "ticker": "X5",
       "prev_price": 2377.0,
-      "curr_price": 1987.0,
-      "diff": -390.0,
-      "pct": -16.41
+      "curr_price": 1988.5,
+      "diff": -388.5,
+      "pct": -16.34
     }
   },
   "inefficiencies": {
@@ -10097,11 +10097,11 @@
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
     "total_invested": 303659.0,
-    "total_current": 263153.92,
-    "total_pnl": -40505.08,
-    "total_pnl_pct": -13.34,
-    "total_shares": 202458.6,
-    "total_etf": 50736.0,
+    "total_current": 263278.42,
+    "total_pnl": -40380.58,
+    "total_pnl_pct": -13.3,
+    "total_shares": 202541.1,
+    "total_etf": 50778.0,
     "total_bonds": 0.0,
     "positions": [
       {
@@ -10110,11 +10110,11 @@
         "itype": "share",
         "qty": 55.0,
         "avg_price": 2809.6,
-        "curr_price": 1987.0,
+        "curr_price": 1988.5,
         "invested": 154528.0,
-        "current_val": 109285.0,
-        "pnl": -45380.0,
-        "pnl_pct": -29.37
+        "current_val": 109367.5,
+        "pnl": -45297.5,
+        "pnl_pct": -29.31
       },
       {
         "figi": "TCS80A101X50",
@@ -10122,11 +10122,11 @@
         "itype": "etf",
         "qty": 4200.0,
         "avg_price": 13.12,
-        "curr_price": 12.08,
+        "curr_price": 12.09,
         "invested": 55104.0,
-        "current_val": 50736.0,
-        "pnl": -7102.3,
-        "pnl_pct": -12.89
+        "current_val": 50778.0,
+        "pnl": -7060.3,
+        "pnl_pct": -12.81
       },
       {
         "figi": "BBG004730N88",
@@ -10207,35 +10207,6 @@
           "TGLD": {
             "signal": "negative",
             "reason": "Золото теряет как защитный актив при снижении рисков"
-          }
-        }
-      },
-      {
-        "id": "GEOPOLITICAL_ESCALATION",
-        "signal": "danger",
-        "message": "Геополитическая эскалация — защитная позиция по портфелю",
-        "news_title": "Песков: гибридная война против России ведется уже давно",
-        "source": "Ведомости",
-        "portfolio_impact": {
-          "TGLD": {
-            "signal": "positive",
-            "reason": "Золото растёт в условиях неопределённости"
-          },
-          "SBER": {
-            "signal": "high_risk",
-            "reason": "Банковский сектор под давлением"
-          },
-          "X5": {
-            "signal": "neutral",
-            "reason": "Ритейл — защитный сектор"
-          },
-          "LENT": {
-            "signal": "neutral",
-            "reason": "Аналогично X5"
-          },
-          "BELU": {
-            "signal": "neutral",
-            "reason": "Защитный потребительский сектор"
           }
         }
       }
@@ -10321,33 +10292,6 @@
           "reason": "Золото теряет как защитный актив при снижении рисков"
         }
       }
-    },
-    {
-      "rule_id": "GEOPOLITICAL_ESCALATION",
-      "signal": "danger",
-      "message": "Геополитическая эскалация — защитная позиция по портфелю (Ведомости): Песков: гибридная война против России ведется уже давно",
-      "portfolio_impact": {
-        "TGLD": {
-          "signal": "positive",
-          "reason": "Золото растёт в условиях неопределённости"
-        },
-        "SBER": {
-          "signal": "high_risk",
-          "reason": "Банковский сектор под давлением"
-        },
-        "X5": {
-          "signal": "neutral",
-          "reason": "Ритейл — защитный сектор"
-        },
-        "LENT": {
-          "signal": "neutral",
-          "reason": "Аналогично X5"
-        },
-        "BELU": {
-          "signal": "neutral",
-          "reason": "Защитный потребительский сектор"
-        }
-      }
     }
   ],
   "portfolio_signals": {
@@ -10359,10 +10303,6 @@
       {
         "signal": "positive",
         "reason": "Снятие санкционного давления — рост банковского сектора"
-      },
-      {
-        "signal": "high_risk",
-        "reason": "Банковский сектор под давлением"
       }
     ],
     "X5": [
@@ -10373,10 +10313,6 @@
       {
         "signal": "positive",
         "reason": "Рост потребительского доверия"
-      },
-      {
-        "signal": "neutral",
-        "reason": "Ритейл — защитный сектор"
       }
     ],
     "LENT": [
@@ -10386,10 +10322,6 @@
       },
       {
         "signal": "positive",
-        "reason": "Аналогично X5"
-      },
-      {
-        "signal": "neutral",
         "reason": "Аналогично X5"
       }
     ],
@@ -10401,10 +10333,6 @@
       {
         "signal": "positive",
         "reason": "Рост потребительских расходов"
-      },
-      {
-        "signal": "neutral",
-        "reason": "Защитный потребительский сектор"
       }
     ],
     "TGLD": [
@@ -10415,10 +10343,6 @@
       {
         "signal": "negative",
         "reason": "Золото теряет как защитный актив при снижении рисков"
-      },
-      {
-        "signal": "positive",
-        "reason": "Золото растёт в условиях неопределённости"
       }
     ]
   },
@@ -10429,8 +10353,8 @@
     "net_invested": 334343.01,
     "deposit_value": 373175.61,
     "deposit_income": 38832.6,
-    "stocks_current": 263153.92,
-    "diff": -110021.69,
+    "stocks_current": 263278.42,
+    "diff": -109897.19,
     "sber_rate_today": 6.5
   }
 }
