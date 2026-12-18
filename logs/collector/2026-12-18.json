@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-18",
-    "time": "14:40",
+    "time": "14:43",
     "month": 12,
     "weekday": 4,
     "is_friday": true
@@ -14,14 +14,14 @@
     "usd_change": 0.19
   },
   "oil": {
-    "price": 87.98,
+    "price": 87.96,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 249675.0,
+    "total_value": 249622.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -47,10 +47,10 @@
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 340,
-        "price": 270.24,
+        "price": 270.21,
         "change": 0,
         "pct": 0,
-        "value": 91882.0,
+        "value": 91871.0,
         "day_rub": 0,
         "pe": 3.4,
         "eps_ttm": 78.4,
@@ -65,10 +65,10 @@
         "ticker": "TGLD",
         "name": "БПИФ «Тинькофф Золото»",
         "qty": 4200,
-        "price": 11.89,
+        "price": 11.88,
         "change": 0,
         "pct": 0,
-        "value": 49938.0,
+        "value": 49896.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -115,7 +115,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 87.98,
+      "price": 87.96,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -168,9 +168,9 @@
     "prev_date": "2026-11-30",
     "curr_date": "2026-12-18",
     "prev_value": 277133.0,
-    "curr_value": 249675.0,
-    "diff_rub": -27458.0,
-    "diff_pct": -9.91,
+    "curr_value": 249622.0,
+    "diff_rub": -27511.0,
+    "diff_pct": -9.93,
     "positions": [
       {
         "ticker": "X5",
@@ -182,24 +182,24 @@
       {
         "ticker": "SBER",
         "prev_price": 288.73,
-        "curr_price": 270.24,
-        "diff": -18.49,
-        "pct": -6.4
+        "curr_price": 270.21,
+        "diff": -18.52,
+        "pct": -6.41
       },
       {
         "ticker": "TGLD",
         "prev_price": 11.67,
-        "curr_price": 11.89,
-        "diff": 0.22,
-        "pct": 1.89
+        "curr_price": 11.88,
+        "diff": 0.21,
+        "pct": 1.8
       }
     ],
     "best": {
       "ticker": "TGLD",
       "prev_price": 11.67,
-      "curr_price": 11.89,
-      "diff": 0.22,
-      "pct": 1.89
+      "curr_price": 11.88,
+      "diff": 0.21,
+      "pct": 1.8
     },
     "worst": {
       "ticker": "X5",
@@ -10097,11 +10097,11 @@
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
     "total_invested": 303659.0,
-    "total_current": 254354.46,
-    "total_pnl": -49304.54,
-    "total_pnl_pct": -16.24,
-    "total_shares": 199736.6,
-    "total_etf": 49938.0,
+    "total_current": 254302.26,
+    "total_pnl": -49356.74,
+    "total_pnl_pct": -16.25,
+    "total_shares": 199726.4,
+    "total_etf": 49896.0,
     "total_bonds": 0.0,
     "positions": [
       {
@@ -10122,11 +10122,11 @@
         "itype": "etf",
         "qty": 4200.0,
         "avg_price": 13.12,
-        "curr_price": 11.89,
+        "curr_price": 11.88,
         "invested": 55104.0,
-        "current_val": 49938.0,
-        "pnl": -7900.3,
-        "pnl_pct": -14.34
+        "current_val": 49896.0,
+        "pnl": -7942.3,
+        "pnl_pct": -14.41
       },
       {
         "figi": "BBG004730N88",
@@ -10134,11 +10134,11 @@
         "itype": "share",
         "qty": 340.0,
         "avg_price": 276.55,
-        "curr_price": 270.24,
+        "curr_price": 270.21,
         "invested": 94027.0,
-        "current_val": 91881.6,
-        "pnl": -1834.83,
-        "pnl_pct": -1.95
+        "current_val": 91871.4,
+        "pnl": -1845.03,
+        "pnl_pct": -1.96
       }
     ],
     "as_of": "2026-12-18"
@@ -10189,8 +10189,8 @@
     "net_invested": 334343.01,
     "deposit_value": 373261.38,
     "deposit_income": 38918.37,
-    "stocks_current": 254354.46,
-    "diff": -118906.92,
+    "stocks_current": 254302.26,
+    "diff": -118959.12,
     "sber_rate_today": 6.5
   }
 }
