@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-22",
-    "time": "06:31",
+    "time": "06:44",
     "month": 12,
     "weekday": 1,
     "is_friday": false
@@ -21,7 +21,7 @@
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 243159.0,
+    "total_value": 243097.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,10 +29,10 @@
         "ticker": "X5",
         "name": "ПАО «Корпоративный центр ИКС 5»",
         "qty": 55,
-        "price": 1880.0,
+        "price": 1880.5,
         "change": 0,
         "pct": 0,
-        "value": 103400.0,
+        "value": 103428.0,
         "day_rub": 0,
         "pe": 6.1,
         "eps_ttm": 306.0,
@@ -40,17 +40,17 @@
         "pe_vs_sector": "на уровне среднего",
         "ath": 3764,
         "prev_price": null,
-        "pct_from_ath": -50.1,
+        "pct_from_ath": -50.0,
         "near_ath": false
       },
       {
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 340,
-        "price": 267.7,
+        "price": 267.46,
         "change": 0,
         "pct": 0,
-        "value": 91018.0,
+        "value": 90936.0,
         "day_rub": 0,
         "pe": 3.4,
         "eps_ttm": 78.4,
@@ -58,7 +58,7 @@
         "pe_vs_sector": "ниже среднего",
         "ath": 388.11,
         "prev_price": null,
-        "pct_from_ath": -31.0,
+        "pct_from_ath": -31.1,
         "near_ath": false
       },
       {
@@ -82,11 +82,11 @@
       {
         "ticker": "futures",
         "name": "futures",
-        "qty": 6,
-        "price": 3.579,
+        "qty": 4,
+        "price": 3.222,
         "change": 0,
         "pct": 0,
-        "value": 21.0,
+        "value": 13.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -191,23 +191,23 @@
     "prev_date": "2026-11-30",
     "curr_date": "2026-12-22",
     "prev_value": 277133.0,
-    "curr_value": 243159.0,
-    "diff_rub": -33974.0,
-    "diff_pct": -12.26,
+    "curr_value": 243097.0,
+    "diff_rub": -34036.0,
+    "diff_pct": -12.28,
     "positions": [
       {
         "ticker": "X5",
         "prev_price": 2377.0,
-        "curr_price": 1880.0,
-        "diff": -497.0,
-        "pct": -20.91
+        "curr_price": 1880.5,
+        "diff": -496.5,
+        "pct": -20.89
       },
       {
         "ticker": "SBER",
         "prev_price": 288.73,
-        "curr_price": 267.7,
-        "diff": -21.03,
-        "pct": -7.28
+        "curr_price": 267.46,
+        "diff": -21.27,
+        "pct": -7.37
       },
       {
         "ticker": "TGLD",
@@ -227,9 +227,9 @@
     "worst": {
       "ticker": "X5",
       "prev_price": 2377.0,
-      "curr_price": 1880.0,
-      "diff": -497.0,
-      "pct": -20.91
+      "curr_price": 1880.5,
+      "diff": -496.5,
+      "pct": -20.89
     }
   },
   "inefficiencies": {
@@ -10125,11 +10125,11 @@
   "tinkoff_portfolio": {
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
-    "total_invested": 303692.49,
-    "total_current": 247258.7,
-    "total_pnl": -56433.79,
-    "total_pnl_pct": -18.58,
-    "total_shares": 194418.0,
+    "total_invested": 303671.49,
+    "total_current": 247024.86,
+    "total_pnl": -56646.63,
+    "total_pnl_pct": -18.65,
+    "total_shares": 194363.9,
     "total_etf": 48720.0,
     "total_bonds": 0.0,
     "positions": [
@@ -10139,11 +10139,11 @@
         "itype": "share",
         "qty": 55.0,
         "avg_price": 2809.6,
-        "curr_price": 1880.0,
+        "curr_price": 1880.5,
         "invested": 154528.0,
-        "current_val": 103400.0,
-        "pnl": -51265.0,
-        "pnl_pct": -33.18
+        "current_val": 103427.5,
+        "pnl": -51237.5,
+        "pnl_pct": -33.16
       },
       {
         "figi": "FNG012700000",
@@ -10151,23 +10151,11 @@
         "itype": "futures",
         "qty": 4.0,
         "avg_price": 3.122,
-        "curr_price": 3.202,
+        "curr_price": 3.222,
         "invested": 12.49,
-        "current_val": 12.81,
-        "pnl": 2629.48,
-        "pnl_pct": 21056.05
-      },
-      {
-        "figi": "FNG122600000",
-        "ticker": "futures",
-        "itype": "futures",
-        "qty": 6.0,
-        "avg_price": 3.5,
-        "curr_price": 3.579,
-        "invested": 21.0,
-        "current_val": 21.47,
-        "pnl": 3994.14,
-        "pnl_pct": 19019.71
+        "current_val": 12.89,
+        "pnl": 3328.44,
+        "pnl_pct": 26653.11
       },
       {
         "figi": "TCS80A101X50",
@@ -10187,11 +10175,11 @@
         "itype": "share",
         "qty": 340.0,
         "avg_price": 276.55,
-        "curr_price": 267.7,
+        "curr_price": 267.46,
         "invested": 94027.0,
-        "current_val": 91018.0,
-        "pnl": -2698.43,
-        "pnl_pct": -2.87
+        "current_val": 90936.4,
+        "pnl": -2780.03,
+        "pnl_pct": -2.96
       }
     ],
     "as_of": "2026-12-22"
@@ -10204,7 +10192,37 @@
       "BELU": [],
       "TGLD": []
     },
-    "global_alerts": [],
+    "global_alerts": [
+      {
+        "id": "SANCTIONS_NEW",
+        "signal": "danger",
+        "message": "Новые санкционные риски — общий негатив для российского рынка",
+        "news_title": "WSJ: санкции США теряют эффективность на фоне сближения России и Китая",
+        "source": "Ведомости",
+        "portfolio_impact": {
+          "SBER": {
+            "signal": "high_risk",
+            "reason": "Банковский сектор наиболее уязвим к санкциям"
+          },
+          "X5": {
+            "signal": "low_risk",
+            "reason": "Ритейл менее уязвим — внутренний рынок"
+          },
+          "LENT": {
+            "signal": "low_risk",
+            "reason": "Аналогично X5"
+          },
+          "BELU": {
+            "signal": "low_risk",
+            "reason": "Внутренний рынок, но импортный алкоголь под риском"
+          },
+          "TGLD": {
+            "signal": "positive",
+            "reason": "Золото — защитный актив в условиях санкций"
+          }
+        }
+      }
+    ],
     "total_collected": 115
   },
   "rules_fired": [
@@ -10232,9 +10250,67 @@
           "reason": "Новогодний рост выручки"
         }
       }
+    },
+    {
+      "rule_id": "SANCTIONS_NEW",
+      "signal": "danger",
+      "message": "Новые санкционные риски — общий негатив для российского рынка (Ведомости): WSJ: санкции США теряют эффективность на фоне сближения России и Китая",
+      "portfolio_impact": {
+        "SBER": {
+          "signal": "high_risk",
+          "reason": "Банковский сектор наиболее уязвим к санкциям"
+        },
+        "X5": {
+          "signal": "low_risk",
+          "reason": "Ритейл менее уязвим — внутренний рынок"
+        },
+        "LENT": {
+          "signal": "low_risk",
+          "reason": "Аналогично X5"
+        },
+        "BELU": {
+          "signal": "low_risk",
+          "reason": "Внутренний рынок, но импортный алкоголь под риском"
+        },
+        "TGLD": {
+          "signal": "positive",
+          "reason": "Золото — защитный актив в условиях санкций"
+        }
+      }
     }
   ],
-  "portfolio_signals": {},
+  "portfolio_signals": {
+    "SBER": [
+      {
+        "signal": "high_risk",
+        "reason": "Банковский сектор наиболее уязвим к санкциям"
+      }
+    ],
+    "X5": [
+      {
+        "signal": "low_risk",
+        "reason": "Ритейл менее уязвим — внутренний рынок"
+      }
+    ],
+    "LENT": [
+      {
+        "signal": "low_risk",
+        "reason": "Аналогично X5"
+      }
+    ],
+    "BELU": [
+      {
+        "signal": "low_risk",
+        "reason": "Внутренний рынок, но импортный алкоголь под риском"
+      }
+    ],
+    "TGLD": [
+      {
+        "signal": "positive",
+        "reason": "Золото — защитный актив в условиях санкций"
+      }
+    ]
+  },
   "deposit_comparison": {
     "date": "2026-12-22",
     "total_spent": 434884.61,
@@ -10242,8 +10318,8 @@
     "net_invested": 334343.01,
     "deposit_value": 373604.49,
     "deposit_income": 39261.48,
-    "stocks_current": 247258.7,
-    "diff": -126345.79,
+    "stocks_current": 247024.86,
+    "diff": -126579.63,
     "sber_rate_today": 6.5
   }
 }
