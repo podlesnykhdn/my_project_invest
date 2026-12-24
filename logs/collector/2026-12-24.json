@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-24",
-    "time": "08:18",
+    "time": "08:31",
     "month": 12,
     "weekday": 3,
     "is_friday": false
@@ -14,14 +14,14 @@
     "usd_change": 0.0
   },
   "oil": {
-    "price": 87.77,
+    "price": 87.88,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 256557.0,
+    "total_value": 256995.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,28 +29,28 @@
         "ticker": "X5",
         "name": "ПАО «Корпоративный центр ИКС 5»",
         "qty": 55,
-        "price": 1941.0,
+        "price": 1944.5,
         "change": 0,
         "pct": 0,
-        "value": 106755.0,
+        "value": 106948.0,
         "day_rub": 0,
-        "pe": 6.3,
+        "pe": 6.4,
         "eps_ttm": 306.0,
         "pe_sector_avg": 6.5,
         "pe_vs_sector": "на уровне среднего",
         "ath": 3764,
         "prev_price": null,
-        "pct_from_ath": -48.4,
+        "pct_from_ath": -48.3,
         "near_ath": false
       },
       {
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 355,
-        "price": 276.0,
+        "price": 276.69,
         "change": 0,
         "pct": 0,
-        "value": 97980.0,
+        "value": 98225.0,
         "day_rub": 0,
         "pe": 3.5,
         "eps_ttm": 78.4,
@@ -58,7 +58,7 @@
         "pe_vs_sector": "ниже среднего",
         "ath": 388.11,
         "prev_price": null,
-        "pct_from_ath": -28.9,
+        "pct_from_ath": -28.7,
         "near_ath": false
       },
       {
@@ -83,7 +83,7 @@
         "ticker": "futures",
         "name": "futures",
         "qty": 7,
-        "price": 3.454,
+        "price": 3.449,
         "change": 0,
         "pct": 0,
         "value": 24.0,
@@ -133,7 +133,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 87.77,
+      "price": 87.88,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -191,23 +191,23 @@
     "prev_date": "2026-11-30",
     "curr_date": "2026-12-24",
     "prev_value": 277133.0,
-    "curr_value": 256557.0,
-    "diff_rub": -20576.0,
-    "diff_pct": -7.42,
+    "curr_value": 256995.0,
+    "diff_rub": -20138.0,
+    "diff_pct": -7.27,
     "positions": [
       {
         "ticker": "X5",
         "prev_price": 2377.0,
-        "curr_price": 1941.0,
-        "diff": -436.0,
-        "pct": -18.34
+        "curr_price": 1944.5,
+        "diff": -432.5,
+        "pct": -18.2
       },
       {
         "ticker": "SBER",
         "prev_price": 288.73,
-        "curr_price": 276.0,
-        "diff": -12.73,
-        "pct": -4.41
+        "curr_price": 276.69,
+        "diff": -12.04,
+        "pct": -4.17
       },
       {
         "ticker": "TGLD",
@@ -227,9 +227,9 @@
     "worst": {
       "ticker": "X5",
       "prev_price": 2377.0,
-      "curr_price": 1941.0,
-      "diff": -436.0,
-      "pct": -18.34
+      "curr_price": 1944.5,
+      "diff": -432.5,
+      "pct": -18.2
     }
   },
   "inefficiencies": {
@@ -10126,10 +10126,10 @@
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
     "total_invested": 310701.95,
-    "total_current": 260102.61,
-    "total_pnl": -50599.34,
-    "total_pnl_pct": -16.29,
-    "total_shares": 204735.0,
+    "total_current": 260540.06,
+    "total_pnl": -50161.89,
+    "total_pnl_pct": -16.14,
+    "total_shares": 205172.45,
     "total_etf": 51798.0,
     "total_bonds": 0.0,
     "positions": [
@@ -10139,11 +10139,11 @@
         "itype": "share",
         "qty": 55.0,
         "avg_price": 2809.6,
-        "curr_price": 1941.0,
+        "curr_price": 1944.5,
         "invested": 154528.0,
-        "current_val": 106755.0,
-        "pnl": -47910.0,
-        "pnl_pct": -31.0
+        "current_val": 106947.5,
+        "pnl": -47717.5,
+        "pnl_pct": -30.88
       },
       {
         "figi": "FNG012700000",
@@ -10151,11 +10151,11 @@
         "itype": "futures",
         "qty": 15.0,
         "avg_price": 3.17,
-        "curr_price": 3.128,
+        "curr_price": 3.121,
         "invested": 47.55,
-        "current_val": 46.92,
-        "pnl": -4977.24,
-        "pnl_pct": -10467.38
+        "current_val": 46.81,
+        "pnl": -6088.73,
+        "pnl_pct": -12804.9
       },
       {
         "figi": "FNG122600000",
@@ -10163,11 +10163,11 @@
         "itype": "futures",
         "qty": 7.0,
         "avg_price": 3.493,
-        "curr_price": 3.454,
+        "curr_price": 3.449,
         "invested": 24.45,
-        "current_val": 24.18,
-        "pnl": -2132.39,
-        "pnl_pct": -8721.07
+        "current_val": 24.14,
+        "pnl": -2593.45,
+        "pnl_pct": -10606.72
       },
       {
         "figi": "TCS80A101X50",
@@ -10187,11 +10187,11 @@
         "itype": "share",
         "qty": 355.0,
         "avg_price": 276.39,
-        "curr_price": 276.0,
+        "curr_price": 276.69,
         "invested": 98118.45,
-        "current_val": 97980.0,
-        "pnl": 169.17,
-        "pnl_pct": 0.17
+        "current_val": 98224.95,
+        "pnl": 414.12,
+        "pnl_pct": 0.42
       }
     ],
     "as_of": "2026-12-24"
@@ -10204,38 +10204,8 @@
       "BELU": [],
       "TGLD": []
     },
-    "global_alerts": [
-      {
-        "id": "PEACE_TALKS",
-        "signal": "positive",
-        "message": "Сигналы деэскалации — позитив для российского рынка",
-        "news_title": "Рождественское перемирие начало действовать в зоне спецоперации",
-        "source": "Ведомости",
-        "portfolio_impact": {
-          "SBER": {
-            "signal": "positive",
-            "reason": "Снятие санкционного давления — рост банковского сектора"
-          },
-          "X5": {
-            "signal": "positive",
-            "reason": "Рост потребительского доверия"
-          },
-          "LENT": {
-            "signal": "positive",
-            "reason": "Аналогично X5"
-          },
-          "BELU": {
-            "signal": "positive",
-            "reason": "Рост потребительских расходов"
-          },
-          "TGLD": {
-            "signal": "negative",
-            "reason": "Золото теряет как защитный актив при снижении рисков"
-          }
-        }
-      }
-    ],
-    "total_collected": 115
+    "global_alerts": [],
+    "total_collected": 85
   },
   "rules_fired": [
     {
@@ -10262,67 +10232,9 @@
           "reason": "Новогодний рост выручки"
         }
       }
-    },
-    {
-      "rule_id": "PEACE_TALKS",
-      "signal": "positive",
-      "message": "Сигналы деэскалации — позитив для российского рынка (Ведомости): Рождественское перемирие начало действовать в зоне спецоперации",
-      "portfolio_impact": {
-        "SBER": {
-          "signal": "positive",
-          "reason": "Снятие санкционного давления — рост банковского сектора"
-        },
-        "X5": {
-          "signal": "positive",
-          "reason": "Рост потребительского доверия"
-        },
-        "LENT": {
-          "signal": "positive",
-          "reason": "Аналогично X5"
-        },
-        "BELU": {
-          "signal": "positive",
-          "reason": "Рост потребительских расходов"
-        },
-        "TGLD": {
-          "signal": "negative",
-          "reason": "Золото теряет как защитный актив при снижении рисков"
-        }
-      }
     }
   ],
-  "portfolio_signals": {
-    "SBER": [
-      {
-        "signal": "positive",
-        "reason": "Снятие санкционного давления — рост банковского сектора"
-      }
-    ],
-    "X5": [
-      {
-        "signal": "positive",
-        "reason": "Рост потребительского доверия"
-      }
-    ],
-    "LENT": [
-      {
-        "signal": "positive",
-        "reason": "Аналогично X5"
-      }
-    ],
-    "BELU": [
-      {
-        "signal": "positive",
-        "reason": "Рост потребительских расходов"
-      }
-    ],
-    "TGLD": [
-      {
-        "signal": "negative",
-        "reason": "Золото теряет как защитный актив при снижении рисков"
-      }
-    ]
-  },
+  "portfolio_signals": {},
   "deposit_comparison": {
     "date": "2026-12-24",
     "total_spent": 434884.61,
@@ -10330,8 +10242,8 @@
     "net_invested": 334343.01,
     "deposit_value": 373776.04,
     "deposit_income": 39433.03,
-    "stocks_current": 260102.61,
-    "diff": -113673.43,
+    "stocks_current": 260540.06,
+    "diff": -113235.98,
     "sber_rate_today": 6.5
   }
 }
