@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-24",
-    "time": "03:01",
+    "time": "06:31",
     "month": 12,
     "weekday": 3,
     "is_friday": false
@@ -14,14 +14,14 @@
     "usd_change": 0.0
   },
   "oil": {
-    "price": 88.15,
+    "price": 87.51,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 253673.0,
+    "total_value": 253698.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,10 +29,10 @@
         "ticker": "X5",
         "name": "ПАО «Корпоративный центр ИКС 5»",
         "qty": 55,
-        "price": 1943.0,
+        "price": 1939.5,
         "change": 0,
         "pct": 0,
-        "value": 106865.0,
+        "value": 106672.0,
         "day_rub": 0,
         "pe": 6.3,
         "eps_ttm": 306.0,
@@ -40,17 +40,17 @@
         "pe_vs_sector": "на уровне среднего",
         "ath": 3764,
         "prev_price": null,
-        "pct_from_ath": -48.4,
+        "pct_from_ath": -48.5,
         "near_ath": false
       },
       {
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 350,
-        "price": 278.32,
+        "price": 276.63,
         "change": 0,
         "pct": 0,
-        "value": 97412.0,
+        "value": 96820.0,
         "day_rub": 0,
         "pe": 3.5,
         "eps_ttm": 78.4,
@@ -58,17 +58,17 @@
         "pe_vs_sector": "ниже среднего",
         "ath": 388.11,
         "prev_price": null,
-        "pct_from_ath": -28.3,
+        "pct_from_ath": -28.7,
         "near_ath": false
       },
       {
         "ticker": "TGLD",
         "name": "БПИФ «Тинькофф Золото»",
         "qty": 4300,
-        "price": 11.48,
+        "price": 11.67,
         "change": 0,
         "pct": 0,
-        "value": 49364.0,
+        "value": 50181.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -82,11 +82,11 @@
       {
         "ticker": "futures",
         "name": "futures",
-        "qty": 10,
-        "price": 3.203,
+        "qty": 7,
+        "price": 3.488,
         "change": 0,
         "pct": 0,
-        "value": 32.0,
+        "value": 24.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -133,7 +133,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 88.15,
+      "price": 87.51,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -191,45 +191,45 @@
     "prev_date": "2026-11-30",
     "curr_date": "2026-12-24",
     "prev_value": 277133.0,
-    "curr_value": 253673.0,
-    "diff_rub": -23460.0,
-    "diff_pct": -8.47,
+    "curr_value": 253698.0,
+    "diff_rub": -23435.0,
+    "diff_pct": -8.46,
     "positions": [
       {
         "ticker": "X5",
         "prev_price": 2377.0,
-        "curr_price": 1943.0,
-        "diff": -434.0,
-        "pct": -18.26
+        "curr_price": 1939.5,
+        "diff": -437.5,
+        "pct": -18.41
       },
       {
         "ticker": "SBER",
         "prev_price": 288.73,
-        "curr_price": 278.32,
-        "diff": -10.41,
-        "pct": -3.61
+        "curr_price": 276.63,
+        "diff": -12.1,
+        "pct": -4.19
       },
       {
         "ticker": "TGLD",
         "prev_price": 11.67,
-        "curr_price": 11.48,
-        "diff": -0.19,
-        "pct": -1.63
+        "curr_price": 11.67,
+        "diff": 0.0,
+        "pct": 0.0
       }
     ],
     "best": {
       "ticker": "TGLD",
       "prev_price": 11.67,
-      "curr_price": 11.48,
-      "diff": -0.19,
-      "pct": -1.63
+      "curr_price": 11.67,
+      "diff": 0.0,
+      "pct": 0.0
     },
     "worst": {
       "ticker": "X5",
       "prev_price": 2377.0,
-      "curr_price": 1943.0,
-      "diff": -434.0,
-      "pct": -18.26
+      "curr_price": 1939.5,
+      "diff": -437.5,
+      "pct": -18.41
     }
   },
   "inefficiencies": {
@@ -10125,12 +10125,12 @@
   "tinkoff_portfolio": {
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
-    "total_invested": 307540.22,
-    "total_current": 260675.98,
-    "total_pnl": -46864.24,
-    "total_pnl_pct": -15.24,
-    "total_shares": 204277.0,
-    "total_etf": 49364.0,
+    "total_invested": 307564.67,
+    "total_current": 260507.67,
+    "total_pnl": -47057.0,
+    "total_pnl_pct": -15.3,
+    "total_shares": 203493.0,
+    "total_etf": 50181.0,
     "total_bonds": 0.0,
     "positions": [
       {
@@ -10139,11 +10139,11 @@
         "itype": "share",
         "qty": 55.0,
         "avg_price": 2809.6,
-        "curr_price": 1943.0,
+        "curr_price": 1939.5,
         "invested": 154528.0,
-        "current_val": 106865.0,
-        "pnl": -47800.0,
-        "pnl_pct": -30.93
+        "current_val": 106672.5,
+        "pnl": -47992.5,
+        "pnl_pct": -31.06
       },
       {
         "figi": "FNG012700000",
@@ -10151,11 +10151,23 @@
         "itype": "futures",
         "qty": 10.0,
         "avg_price": 3.172,
-        "curr_price": 3.203,
+        "curr_price": 3.17,
         "invested": 31.72,
-        "current_val": 32.03,
-        "pnl": 2597.18,
-        "pnl_pct": 8187.83
+        "current_val": 31.7,
+        "pnl": 127.26,
+        "pnl_pct": 401.2
+      },
+      {
+        "figi": "FNG122600000",
+        "ticker": "futures",
+        "itype": "futures",
+        "qty": 7.0,
+        "avg_price": 3.493,
+        "curr_price": 3.488,
+        "invested": 24.45,
+        "current_val": 24.42,
+        "pnl": -57.63,
+        "pnl_pct": -235.7
       },
       {
         "figi": "TCS80A101X50",
@@ -10163,11 +10175,11 @@
         "itype": "etf",
         "qty": 4300.0,
         "avg_price": 13.08,
-        "curr_price": 11.48,
+        "curr_price": 11.67,
         "invested": 56244.0,
-        "current_val": 49364.0,
-        "pnl": -9620.3,
-        "pnl_pct": -17.1
+        "current_val": 50181.0,
+        "pnl": -8803.3,
+        "pnl_pct": -15.65
       },
       {
         "figi": "BBG004730N88",
@@ -10175,11 +10187,11 @@
         "itype": "share",
         "qty": 350.0,
         "avg_price": 276.39,
-        "curr_price": 278.32,
+        "curr_price": 276.63,
         "invested": 96736.5,
-        "current_val": 97412.0,
-        "pnl": 983.17,
-        "pnl_pct": 1.02
+        "current_val": 96820.5,
+        "pnl": 391.67,
+        "pnl_pct": 0.4
       }
     ],
     "as_of": "2026-12-24"
@@ -10197,8 +10209,8 @@
         "id": "PEACE_TALKS",
         "signal": "positive",
         "message": "Сигналы деэскалации — позитив для российского рынка",
-        "news_title": "Трамп назвал рождественское перемирие на Украине «шагом к миру»",
-        "source": "РБК",
+        "news_title": "Рождественское перемирие начало действовать в зоне спецоперации",
+        "source": "Ведомости",
         "portfolio_impact": {
           "SBER": {
             "signal": "positive",
@@ -10223,7 +10235,7 @@
         }
       }
     ],
-    "total_collected": 115
+    "total_collected": 85
   },
   "rules_fired": [
     {
@@ -10254,7 +10266,7 @@
     {
       "rule_id": "PEACE_TALKS",
       "signal": "positive",
-      "message": "Сигналы деэскалации — позитив для российского рынка (РБК): Трамп назвал рождественское перемирие на Украине «шагом к миру»",
+      "message": "Сигналы деэскалации — позитив для российского рынка (Ведомости): Рождественское перемирие начало действовать в зоне спецоперации",
       "portfolio_impact": {
         "SBER": {
           "signal": "positive",
@@ -10318,8 +10330,8 @@
     "net_invested": 334343.01,
     "deposit_value": 373776.04,
     "deposit_income": 39433.03,
-    "stocks_current": 260675.98,
-    "diff": -113100.06,
+    "stocks_current": 260507.67,
+    "diff": -113268.37,
     "sber_rate_today": 6.5
   }
 }
