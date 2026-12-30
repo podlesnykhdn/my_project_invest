@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-30",
-    "time": "13:32",
+    "time": "13:44",
     "month": 12,
     "weekday": 2,
     "is_friday": false
@@ -21,7 +21,7 @@
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 182278.0,
+    "total_value": 182328.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,10 +29,10 @@
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 388,
-        "price": 274.51,
+        "price": 274.81,
         "change": 0,
         "pct": 0,
-        "value": 106510.0,
+        "value": 106626.0,
         "day_rub": 0,
         "pe": 3.5,
         "eps_ttm": 78.4,
@@ -40,17 +40,17 @@
         "pe_vs_sector": "ниже среднего",
         "ath": 388.11,
         "prev_price": null,
-        "pct_from_ath": -29.3,
+        "pct_from_ath": -29.2,
         "near_ath": false
       },
       {
         "ticker": "TGLD",
         "name": "БПИФ «Тинькофф Золото»",
         "qty": 6600,
-        "price": 11.48,
+        "price": 11.47,
         "change": 0,
         "pct": 0,
-        "value": 75768.0,
+        "value": 75702.0,
         "day_rub": 0,
         "pe": null,
         "eps_ttm": null,
@@ -145,38 +145,38 @@
     "prev_date": "2026-12-14",
     "curr_date": "2026-12-30",
     "prev_value": 240836.0,
-    "curr_value": 182278.0,
-    "diff_rub": -58558.0,
-    "diff_pct": -24.31,
+    "curr_value": 182328.0,
+    "diff_rub": -58508.0,
+    "diff_pct": -24.29,
     "positions": [
       {
         "ticker": "SBER",
         "prev_price": 276.35,
-        "curr_price": 274.51,
-        "diff": -1.84,
-        "pct": -0.67
+        "curr_price": 274.81,
+        "diff": -1.54,
+        "pct": -0.56
       },
       {
         "ticker": "TGLD",
         "prev_price": 12.01,
-        "curr_price": 11.48,
-        "diff": -0.53,
-        "pct": -4.41
+        "curr_price": 11.47,
+        "diff": -0.54,
+        "pct": -4.5
       }
     ],
     "best": {
       "ticker": "SBER",
       "prev_price": 276.35,
-      "curr_price": 274.51,
-      "diff": -1.84,
-      "pct": -0.67
+      "curr_price": 274.81,
+      "diff": -1.54,
+      "pct": -0.56
     },
     "worst": {
       "ticker": "TGLD",
       "prev_price": 12.01,
-      "curr_price": 11.48,
-      "diff": -0.53,
-      "pct": -4.41
+      "curr_price": 11.47,
+      "diff": -0.54,
+      "pct": -4.5
     }
   },
   "inefficiencies": {
@@ -6775,11 +6775,11 @@
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
     "total_invested": 189347.36,
-    "total_current": 182396.0,
-    "total_pnl": -6951.36,
-    "total_pnl_pct": -3.67,
-    "total_shares": 106509.88,
-    "total_etf": 75768.0,
+    "total_current": 182446.4,
+    "total_pnl": -6900.96,
+    "total_pnl_pct": -3.64,
+    "total_shares": 106626.28,
+    "total_etf": 75702.0,
     "total_bonds": 0.0,
     "positions": [
       {
@@ -6788,11 +6788,11 @@
         "itype": "etf",
         "qty": 6600.0,
         "avg_price": 12.48,
-        "curr_price": 11.48,
+        "curr_price": 11.47,
         "invested": 82368.0,
-        "current_val": 75768.0,
-        "pnl": -9099.97,
-        "pnl_pct": -11.05
+        "current_val": 75702.0,
+        "pnl": -9165.97,
+        "pnl_pct": -11.13
       },
       {
         "figi": "BBG004730N88",
@@ -6800,11 +6800,11 @@
         "itype": "share",
         "qty": 388.0,
         "avg_price": 275.72,
-        "curr_price": 274.51,
+        "curr_price": 274.81,
         "invested": 106979.36,
-        "current_val": 106509.88,
-        "pnl": 639.93,
-        "pnl_pct": 0.6
+        "current_val": 106626.28,
+        "pnl": 756.33,
+        "pnl_pct": 0.71
       }
     ],
     "as_of": "2026-12-30"
@@ -6855,8 +6855,8 @@
     "net_invested": 334343.01,
     "deposit_value": 374290.71,
     "deposit_income": 39947.7,
-    "stocks_current": 182396.0,
-    "diff": -191894.71,
+    "stocks_current": 182446.4,
+    "diff": -191844.31,
     "sber_rate_today": 6.5
   }
 }
