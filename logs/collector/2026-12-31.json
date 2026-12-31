@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-31",
-    "time": "10:08",
+    "time": "10:24",
     "month": 12,
     "weekday": 3,
     "is_friday": false
@@ -14,14 +14,14 @@
     "usd_change": 0.0
   },
   "oil": {
-    "price": 88.89,
+    "price": 88.9,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 182677.0,
+    "total_value": 182584.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,10 +29,10 @@
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 388,
-        "price": 276.05,
+        "price": 275.81,
         "change": 0,
         "pct": 0,
-        "value": 107107.0,
+        "value": 107014.0,
         "day_rub": 0,
         "pe": 3.5,
         "eps_ttm": 78.4,
@@ -97,7 +97,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 88.89,
+      "price": 88.9,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -145,16 +145,16 @@
     "prev_date": "2026-12-14",
     "curr_date": "2026-12-31",
     "prev_value": 240836.0,
-    "curr_value": 182677.0,
-    "diff_rub": -58159.0,
-    "diff_pct": -24.15,
+    "curr_value": 182584.0,
+    "diff_rub": -58252.0,
+    "diff_pct": -24.19,
     "positions": [
       {
         "ticker": "SBER",
         "prev_price": 276.35,
-        "curr_price": 276.05,
-        "diff": -0.3,
-        "pct": -0.11
+        "curr_price": 275.81,
+        "diff": -0.54,
+        "pct": -0.2
       },
       {
         "ticker": "TGLD",
@@ -167,9 +167,9 @@
     "best": {
       "ticker": "SBER",
       "prev_price": 276.35,
-      "curr_price": 276.05,
-      "diff": -0.3,
-      "pct": -0.11
+      "curr_price": 275.81,
+      "diff": -0.54,
+      "pct": -0.2
     },
     "worst": {
       "ticker": "TGLD",
@@ -6775,10 +6775,10 @@
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
     "total_invested": 189347.36,
-    "total_current": 182795.52,
-    "total_pnl": -6551.84,
-    "total_pnl_pct": -3.46,
-    "total_shares": 107107.4,
+    "total_current": 182702.4,
+    "total_pnl": -6644.96,
+    "total_pnl_pct": -3.51,
+    "total_shares": 107014.28,
     "total_etf": 75570.0,
     "total_bonds": 0.0,
     "positions": [
@@ -6800,11 +6800,11 @@
         "itype": "share",
         "qty": 388.0,
         "avg_price": 275.72,
-        "curr_price": 276.05,
+        "curr_price": 275.81,
         "invested": 106979.36,
-        "current_val": 107107.4,
-        "pnl": 1237.45,
-        "pnl_pct": 1.16
+        "current_val": 107014.28,
+        "pnl": 1144.33,
+        "pnl_pct": 1.07
       }
     ],
     "as_of": "2026-12-31"
@@ -6818,6 +6818,35 @@
       "TGLD": []
     },
     "global_alerts": [
+      {
+        "id": "PEACE_TALKS",
+        "signal": "positive",
+        "message": "Сигналы деэскалации — позитив для российского рынка",
+        "news_title": "Минобороны оценило, как соблюдается новогоднее перемирие",
+        "source": "РБК",
+        "portfolio_impact": {
+          "SBER": {
+            "signal": "positive",
+            "reason": "Снятие санкционного давления — рост банковского сектора"
+          },
+          "X5": {
+            "signal": "positive",
+            "reason": "Рост потребительского доверия"
+          },
+          "LENT": {
+            "signal": "positive",
+            "reason": "Аналогично X5"
+          },
+          "BELU": {
+            "signal": "positive",
+            "reason": "Рост потребительских расходов"
+          },
+          "TGLD": {
+            "signal": "negative",
+            "reason": "Золото теряет как защитный актив при снижении рисков"
+          }
+        }
+      },
       {
         "id": "SANCTIONS_NEW",
         "signal": "danger",
@@ -6846,38 +6875,9 @@
             "reason": "Золото — защитный актив в условиях санкций"
           }
         }
-      },
-      {
-        "id": "PEACE_TALKS",
-        "signal": "positive",
-        "message": "Сигналы деэскалации — позитив для российского рынка",
-        "news_title": "Главные новости к утру 31 декабря // Между Россией и Украиной началось новогоднее перемирие",
-        "source": "Коммерсант",
-        "portfolio_impact": {
-          "SBER": {
-            "signal": "positive",
-            "reason": "Снятие санкционного давления — рост банковского сектора"
-          },
-          "X5": {
-            "signal": "positive",
-            "reason": "Рост потребительского доверия"
-          },
-          "LENT": {
-            "signal": "positive",
-            "reason": "Аналогично X5"
-          },
-          "BELU": {
-            "signal": "positive",
-            "reason": "Рост потребительских расходов"
-          },
-          "TGLD": {
-            "signal": "negative",
-            "reason": "Золото теряет как защитный актив при снижении рисков"
-          }
-        }
       }
     ],
-    "total_collected": 85
+    "total_collected": 115
   },
   "rules_fired": [
     {
@@ -6902,6 +6902,33 @@
         "X5": {
           "signal": "positive",
           "reason": "Новогодний рост выручки"
+        }
+      }
+    },
+    {
+      "rule_id": "PEACE_TALKS",
+      "signal": "positive",
+      "message": "Сигналы деэскалации — позитив для российского рынка (РБК): Минобороны оценило, как соблюдается новогоднее перемирие",
+      "portfolio_impact": {
+        "SBER": {
+          "signal": "positive",
+          "reason": "Снятие санкционного давления — рост банковского сектора"
+        },
+        "X5": {
+          "signal": "positive",
+          "reason": "Рост потребительского доверия"
+        },
+        "LENT": {
+          "signal": "positive",
+          "reason": "Аналогично X5"
+        },
+        "BELU": {
+          "signal": "positive",
+          "reason": "Рост потребительских расходов"
+        },
+        "TGLD": {
+          "signal": "negative",
+          "reason": "Золото теряет как защитный актив при снижении рисков"
         }
       }
     },
@@ -6931,84 +6958,57 @@
           "reason": "Золото — защитный актив в условиях санкций"
         }
       }
-    },
-    {
-      "rule_id": "PEACE_TALKS",
-      "signal": "positive",
-      "message": "Сигналы деэскалации — позитив для российского рынка (Коммерсант): Главные новости к утру 31 декабря // Между Россией и Украиной началось новогодне",
-      "portfolio_impact": {
-        "SBER": {
-          "signal": "positive",
-          "reason": "Снятие санкционного давления — рост банковского сектора"
-        },
-        "X5": {
-          "signal": "positive",
-          "reason": "Рост потребительского доверия"
-        },
-        "LENT": {
-          "signal": "positive",
-          "reason": "Аналогично X5"
-        },
-        "BELU": {
-          "signal": "positive",
-          "reason": "Рост потребительских расходов"
-        },
-        "TGLD": {
-          "signal": "negative",
-          "reason": "Золото теряет как защитный актив при снижении рисков"
-        }
-      }
     }
   ],
   "portfolio_signals": {
     "SBER": [
       {
-        "signal": "high_risk",
-        "reason": "Банковский сектор наиболее уязвим к санкциям"
-      },
-      {
         "signal": "positive",
         "reason": "Снятие санкционного давления — рост банковского сектора"
+      },
+      {
+        "signal": "high_risk",
+        "reason": "Банковский сектор наиболее уязвим к санкциям"
       }
     ],
     "X5": [
       {
-        "signal": "low_risk",
-        "reason": "Ритейл менее уязвим — внутренний рынок"
-      },
-      {
         "signal": "positive",
         "reason": "Рост потребительского доверия"
+      },
+      {
+        "signal": "low_risk",
+        "reason": "Ритейл менее уязвим — внутренний рынок"
       }
     ],
     "LENT": [
       {
-        "signal": "low_risk",
+        "signal": "positive",
         "reason": "Аналогично X5"
       },
       {
-        "signal": "positive",
+        "signal": "low_risk",
         "reason": "Аналогично X5"
       }
     ],
     "BELU": [
       {
-        "signal": "low_risk",
-        "reason": "Внутренний рынок, но импортный алкоголь под риском"
-      },
-      {
         "signal": "positive",
         "reason": "Рост потребительских расходов"
+      },
+      {
+        "signal": "low_risk",
+        "reason": "Внутренний рынок, но импортный алкоголь под риском"
       }
     ],
     "TGLD": [
       {
-        "signal": "positive",
-        "reason": "Золото — защитный актив в условиях санкций"
-      },
-      {
         "signal": "negative",
         "reason": "Золото теряет как защитный актив при снижении рисков"
+      },
+      {
+        "signal": "positive",
+        "reason": "Золото — защитный актив в условиях санкций"
       }
     ]
   },
@@ -7019,8 +7019,8 @@
     "net_invested": 334343.01,
     "deposit_value": 374376.48,
     "deposit_income": 40033.47,
-    "stocks_current": 182795.52,
-    "diff": -191580.96,
+    "stocks_current": 182702.4,
+    "diff": -191674.08,
     "sber_rate_today": 6.5
   }
 }
