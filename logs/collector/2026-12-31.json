@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-31",
-    "time": "03:01",
+    "time": "06:31",
     "month": 12,
     "weekday": 3,
     "is_friday": false
@@ -14,14 +14,14 @@
     "usd_change": 0.0
   },
   "oil": {
-    "price": 86.5,
+    "price": 87.54,
     "change": 0.0,
     "change_pct": 0.0,
     "source": "Yahoo Finance ✅",
     "is_cached": false
   },
   "portfolio": {
-    "total_value": 182588.0,
+    "total_value": 182464.0,
     "total_change": 0,
     "total_pct": 0.0,
     "positions": [
@@ -29,10 +29,10 @@
         "ticker": "SBER",
         "name": "ПАО Сбербанк",
         "qty": 388,
-        "price": 275.82,
+        "price": 275.5,
         "change": 0,
         "pct": 0,
-        "value": 107018.0,
+        "value": 106894.0,
         "day_rub": 0,
         "pe": 3.5,
         "eps_ttm": 78.4,
@@ -40,7 +40,7 @@
         "pe_vs_sector": "ниже среднего",
         "ath": 388.11,
         "prev_price": null,
-        "pct_from_ath": -28.9,
+        "pct_from_ath": -29.0,
         "near_ath": false
       },
       {
@@ -97,7 +97,7 @@
       "ticker": "Brent",
       "in_portfolio": false,
       "why_watch": "Влияет на курс рубля и весь российский рынок. Рост нефти → укрепление рубля → позитив для акций.",
-      "price": 86.5,
+      "price": 87.54,
       "change": 0,
       "pct": 0,
       "volume": 0,
@@ -145,16 +145,16 @@
     "prev_date": "2026-12-14",
     "curr_date": "2026-12-31",
     "prev_value": 240836.0,
-    "curr_value": 182588.0,
-    "diff_rub": -58248.0,
-    "diff_pct": -24.19,
+    "curr_value": 182464.0,
+    "diff_rub": -58372.0,
+    "diff_pct": -24.24,
     "positions": [
       {
         "ticker": "SBER",
         "prev_price": 276.35,
-        "curr_price": 275.82,
-        "diff": -0.53,
-        "pct": -0.19
+        "curr_price": 275.5,
+        "diff": -0.85,
+        "pct": -0.31
       },
       {
         "ticker": "TGLD",
@@ -167,9 +167,9 @@
     "best": {
       "ticker": "SBER",
       "prev_price": 276.35,
-      "curr_price": 275.82,
-      "diff": -0.53,
-      "pct": -0.19
+      "curr_price": 275.5,
+      "diff": -0.85,
+      "pct": -0.31
     },
     "worst": {
       "ticker": "TGLD",
@@ -6775,10 +6775,10 @@
     "account_id": "2231486341",
     "account_name": "Брокерский счет",
     "total_invested": 189347.36,
-    "total_current": 182706.28,
-    "total_pnl": -6641.08,
-    "total_pnl_pct": -3.51,
-    "total_shares": 107018.16,
+    "total_current": 182582.12,
+    "total_pnl": -6765.24,
+    "total_pnl_pct": -3.57,
+    "total_shares": 106894.0,
     "total_etf": 75570.0,
     "total_bonds": 0.0,
     "positions": [
@@ -6800,11 +6800,11 @@
         "itype": "share",
         "qty": 388.0,
         "avg_price": 275.72,
-        "curr_price": 275.82,
+        "curr_price": 275.5,
         "invested": 106979.36,
-        "current_val": 107018.16,
-        "pnl": 1148.21,
-        "pnl_pct": 1.07
+        "current_val": 106894.0,
+        "pnl": 1024.05,
+        "pnl_pct": 0.96
       }
     ],
     "as_of": "2026-12-31"
@@ -6846,9 +6846,38 @@
             "reason": "Золото теряет как защитный актив при снижении рисков"
           }
         }
+      },
+      {
+        "id": "SANCTIONS_NEW",
+        "signal": "danger",
+        "message": "Новые санкционные риски — общий негатив для российского рынка",
+        "news_title": "Bloomberg: ответ КНР на санкции США против полупроводников будет ограниченным",
+        "source": "Ведомости",
+        "portfolio_impact": {
+          "SBER": {
+            "signal": "high_risk",
+            "reason": "Банковский сектор наиболее уязвим к санкциям"
+          },
+          "X5": {
+            "signal": "low_risk",
+            "reason": "Ритейл менее уязвим — внутренний рынок"
+          },
+          "LENT": {
+            "signal": "low_risk",
+            "reason": "Аналогично X5"
+          },
+          "BELU": {
+            "signal": "low_risk",
+            "reason": "Внутренний рынок, но импортный алкоголь под риском"
+          },
+          "TGLD": {
+            "signal": "positive",
+            "reason": "Золото — защитный актив в условиях санкций"
+          }
+        }
       }
     ],
-    "total_collected": 85
+    "total_collected": 115
   },
   "rules_fired": [
     {
@@ -6902,6 +6931,33 @@
           "reason": "Золото теряет как защитный актив при снижении рисков"
         }
       }
+    },
+    {
+      "rule_id": "SANCTIONS_NEW",
+      "signal": "danger",
+      "message": "Новые санкционные риски — общий негатив для российского рынка (Ведомости): Bloomberg: ответ КНР на санкции США против полупроводников будет ограниченным",
+      "portfolio_impact": {
+        "SBER": {
+          "signal": "high_risk",
+          "reason": "Банковский сектор наиболее уязвим к санкциям"
+        },
+        "X5": {
+          "signal": "low_risk",
+          "reason": "Ритейл менее уязвим — внутренний рынок"
+        },
+        "LENT": {
+          "signal": "low_risk",
+          "reason": "Аналогично X5"
+        },
+        "BELU": {
+          "signal": "low_risk",
+          "reason": "Внутренний рынок, но импортный алкоголь под риском"
+        },
+        "TGLD": {
+          "signal": "positive",
+          "reason": "Золото — защитный актив в условиях санкций"
+        }
+      }
     }
   ],
   "portfolio_signals": {
@@ -6909,17 +6965,29 @@
       {
         "signal": "positive",
         "reason": "Снятие санкционного давления — рост банковского сектора"
+      },
+      {
+        "signal": "high_risk",
+        "reason": "Банковский сектор наиболее уязвим к санкциям"
       }
     ],
     "X5": [
       {
         "signal": "positive",
         "reason": "Рост потребительского доверия"
+      },
+      {
+        "signal": "low_risk",
+        "reason": "Ритейл менее уязвим — внутренний рынок"
       }
     ],
     "LENT": [
       {
         "signal": "positive",
+        "reason": "Аналогично X5"
+      },
+      {
+        "signal": "low_risk",
         "reason": "Аналогично X5"
       }
     ],
@@ -6927,12 +6995,20 @@
       {
         "signal": "positive",
         "reason": "Рост потребительских расходов"
+      },
+      {
+        "signal": "low_risk",
+        "reason": "Внутренний рынок, но импортный алкоголь под риском"
       }
     ],
     "TGLD": [
       {
         "signal": "negative",
         "reason": "Золото теряет как защитный актив при снижении рисков"
+      },
+      {
+        "signal": "positive",
+        "reason": "Золото — защитный актив в условиях санкций"
       }
     ]
   },
@@ -6943,8 +7019,8 @@
     "net_invested": 334343.01,
     "deposit_value": 374376.48,
     "deposit_income": 40033.47,
-    "stocks_current": 182706.28,
-    "diff": -191670.2,
+    "stocks_current": 182582.12,
+    "diff": -191794.36,
     "sber_rate_today": 6.5
   }
 }
